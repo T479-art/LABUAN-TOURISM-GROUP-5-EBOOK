@@ -251,8 +251,9 @@
     </div>
 
     <script>
-        // Your Dropbox direct download link
-        const EPUB_URL = 'https://www.dropbox.com/scl/fi/gift1d4jk8dttg7pjkv5n/book.epub?rlkey=8cffq4g48htxbc6asvgt2yxvy&st=tuxqigv3&dl=1';
+        // Your Dropbox direct download link with CORS proxy
+        const DROPBOX_URL = 'https://www.dropbox.com/scl/fi/gift1d4jk8dttg7pjkv5n/book.epub?rlkey=8cffq4g48htxbc6asvgt2yxvy&st=tuxqigv3&dl=1';
+        const EPUB_URL = 'https://corsproxy.io/?' + encodeURIComponent(DROPBOX_URL);
         
         let book;
         let rendition;
